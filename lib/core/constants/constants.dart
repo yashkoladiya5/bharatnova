@@ -39,5 +39,6 @@ class AppStrings {
 }
 
 class AppConstants {
-  static const String googleMapsApiKey = 'AIzaSyPlaceholderAPIKeyForGoogleMaps';
+  static const String googleMapsApiKey =
+      'AIzaSyBINQNs0Yv_M1b8IhVxZCFILe19uYIL7Ng';
 }
